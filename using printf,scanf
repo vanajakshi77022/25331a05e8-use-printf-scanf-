@@ -1,0 +1,10 @@
+# 25331a05e8-use-printf-scanf-
+#include <stdio.h>
+int main(){
+    char name[10];
+    printf("enter the name ");
+    scanf("%10s",name);
+    printf("hello %s",name);
+    return 0;
+}
+
